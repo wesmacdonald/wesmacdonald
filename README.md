@@ -13,7 +13,7 @@ I've been involved with Visual Studio Team Foundation Server (TFS) since its Bet
   - Migrating from Azure DevOps Server to Azure DevOps Services or GitHub Enterprise
 - 📫 How to reach me: <wesmacdonald@msn.com>
 - 😄 Pronouns: he/him/his
-- ⚡ Fun fact(s): I love to go riding on the trails with my Can-Am Renegade ATV. I use Windows and macOS.
+- ⚡ Fun fact(s): I love to go riding on the trails with my Can-Am Renegade ATV during the summer and snowmobiling in winter. I use Windows, macOS and iOS.
 
 ## Certifications
 - Professional Scrum Developer I ([PSD 1](https://www.credly.com/badges/808eb8ad-3733-4a8a-b63b-3f78bbc8914b/public_url))
@@ -21,8 +21,8 @@ I've been involved with Visual Studio Team Foundation Server (TFS) since its Bet
 - Microsoft Certified: Azure Administrator Associate ([AZ-104](https://www.youracclaim.com/badges/0f045727-4aaf-42cb-9501-67baa5bf5e2d/public_url)) 
 - Microsoft Certified: DevOps Engineer Expert ([AZ-400](https://www.credly.com/badges/31b8014e-c842-40dc-ae8b-067c55a9ce50/public_url)) 
 - Microsoft Certified Trainer (MCT) 2021 – 2022 ([MCT](https://www.credly.com/badges/50647783-cec7-4740-9bbe-54244c99e076/public_url)) 
- 
-
+- GitHub Foundations ([](https://www.credly.com/badges/16cea8fe-3003-4358-bab3-a8ea53352b8e/public_url))
+- Implementing Agentic AI – Accelerate Agentic AI ([](https://www.credly.com/badges/485a13e2-e0ed-4c63-aeae-86a4364221d2/public_url))
 <!--
 **wesmacdonald/wesmacdonald** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
