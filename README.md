@@ -1,39 +1,48 @@
 ![image](https://user-images.githubusercontent.com/1325956/165557292-20800cdb-7050-4ca8-8a2f-5407bf436392.png)
 
+# Hi, I'm Wes MacDonald
 
-### Hi there 👋 Welcome to my GitHub profile
+I'm a Platform Engineer at [LIKE 10 INC.](https://like10.com) in Ottawa, Canada — the consultancy I founded in 2007. I help organizations get more from the Microsoft platform: Azure, Microsoft 365, Entra ID and Intune, with a focus on platform engineering, site reliability engineering (SRE) and DevOps/DevSecOps. Lately that work is centred on AI enablement — Microsoft 365 Copilot, GitHub Copilot and agentic engineering.
 
-I've been involved with Visual Studio Team Foundation Server (TFS) since its Beta release back in mid-2005. I established LIKE 10 INC. in September 2007 to help organizations achieve greater success in their software development efforts and help them leverage the complete Application Lifecycle Management with the Visual Studio Platform. I continue to work with Azure DevOps Server, Azure DevOps Services and GitHub Enterprise and bring DevOps/DevSecOps to all the teams I work with. I was a recipient of the Microsoft Most Valuable Professional (MVP) Award for eleven (11) years and remain a [Reconnect MVP](https://mvp.microsoft.com/en-us/PublicProfile/4014099?fullName=Wes%20MacDonald). 
+I've been in the Microsoft ecosystem since the Team Foundation Server beta in mid-2005, through every generation of TFS, Azure DevOps and SharePoint since. Recent long-running work includes a decade-plus engagement as a Technical Architect at Elections Canada covering Azure DevOps, SharePoint, Microsoft 365 and a GitHub Enterprise Cloud rollout with Copilot Enterprise.
 
-- 🔭 I’m currently working on pipelines on Azure DevOps Services
-- 🌱 I’m currently learning everything I can about [GitHub](https://docs.microsoft.com/en-us/learn/github/) so I can prepare for the certification exams
-- 💬 Ask me about: 
-  - Building and deploying things from Azure DevOps or GitHub
-  - Global DevOps Bootcamp
-  - Migrating from Azure DevOps Server to Azure DevOps Services or GitHub Enterprise
-- 📫 How to reach me: <wesmacdonald@msn.com>
-- 😄 Pronouns: he/him/his
-- ⚡ Fun fact(s): I love to go riding on the trails with my Can-Am Renegade ATV during the summer and snowmobiling in winter. I use Windows, macOS and iOS.
+Right now I'm working toward three Microsoft certifications: AZ-401, AI-103 and AB-100.
 
-## Certifications
-- Professional Scrum Developer I ([PSD 1](https://www.credly.com/badges/808eb8ad-3733-4a8a-b63b-3f78bbc8914b/public_url))
-- CLD277x: Microsoft Service Adoption Specialist ([edx.org](https://courses.edx.org/certificates/d5b19a6b74584b29b3f076a35f511fb1)) 
-- Microsoft Certified: Azure Administrator Associate ([AZ-104](https://www.youracclaim.com/badges/0f045727-4aaf-42cb-9501-67baa5bf5e2d/public_url)) 
-- Microsoft Certified: DevOps Engineer Expert ([AZ-400](https://www.credly.com/badges/31b8014e-c842-40dc-ae8b-067c55a9ce50/public_url)) 
-- Microsoft Certified Trainer (MCT) 2021 – 2022 ([MCT](https://www.credly.com/badges/50647783-cec7-4740-9bbe-54244c99e076/public_url)) 
-- GitHub Foundations ([](https://www.credly.com/badges/16cea8fe-3003-4358-bab3-a8ea53352b8e/public_url))
-- Implementing Agentic AI – Accelerate Agentic AI ([](https://www.credly.com/badges/485a13e2-e0ed-4c63-aeae-86a4364221d2/public_url))
-<!--
-**wesmacdonald/wesmacdonald** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![Website](https://img.shields.io/badge/Website-like10.com-0A3069?style=for-the-badge)](https://like10.com) [![Blog](https://img.shields.io/badge/Blog-blogs.like10.com-0A3069?style=for-the-badge)](https://blogs.like10.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-wesmacdonald-0A3069?style=for-the-badge)](https://www.linkedin.com/in/wesmacdonald) [![X](https://img.shields.io/badge/X-@wesmacdonald-0A3069?style=for-the-badge)](https://x.com/wesmacdonald) [![Microsoft Learn transcript](https://img.shields.io/badge/Learn_Transcript-View-0A3069?style=for-the-badge)](https://learn.microsoft.com/en-us/users/wesmacdonald/transcript/jdlzur9gqrn9wm7?tab=credentials-tab)
 
-Here are some ideas to get you started:
+📫 wesmacdonald@msn.com · Pronouns: he/him
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Recognition:** Microsoft MVP 2008–2018 (11 years, Visual Studio ALM / Development Technologies) · Reconnect MVP · Microsoft Certified Trainer · Organizer, Ottawa SharePoint Saturday and Global DevOps Experience (Ottawa)
+
+### What I work on
+
+- Azure platform engineering and SRE for LIKE 10 clients
+- Microsoft 365, Entra ID and Intune architecture and endpoint management
+- DevOps/DevSecOps: Azure DevOps and GitHub — pipelines, and migrations from TFS / Azure DevOps Server to the cloud
+- AI enablement: Microsoft 365 Copilot, GitHub Copilot and governed agentic engineering
+
+💬 Ask me about building and deploying from Azure DevOps or GitHub, Global DevOps Bootcamp, and migrating from Azure DevOps Server to Azure DevOps Services or GitHub Enterprise.
+
+### Certifications
+
+- Microsoft Certified: DevOps Engineer Expert (AZ-400)
+- Microsoft Certified: Azure Administrator Associate (AZ-104)
+- GitHub Foundations
+- GitHub Copilot (GH-300)
+- Microsoft Certified Trainer (MCT)
+- Professional Scrum Developer I (PSD I)
+- CLD277x: Microsoft Service Adoption Specialist
+
+### Latest from the blog
+
+*Azure DevOps and Visual Studio Awesomeness* — blogging since 2005
+
+- [The public preview of the MemberOf rule operator is ending](https://blogs.like10.com/2026/10/31/the-public-preview-of-the-memberof-rule-operator-is-ending/)
+- [Creating YAML Templates for Flyway CLI in Azure DevOps](https://blogs.like10.com/2024/11/07/creating-yaml-templates-for-flyway-cli-in-azure-devops/)
+- [Azure DevOps Server 2022 RC1 Upgrade Notes](https://blogs.like10.com/2022/09/02/azure-devops-server-2022-rc1-upgrade-notes/)
+
+[More posts on blogs.like10.com](https://blogs.like10.com)
+
+---
+
+Off screen, I'm on the trails — snowmobiling in winter on my Ski-Doo Renegade X 850, and on the ATV in the summer. I use Windows, macOS and iOS.
